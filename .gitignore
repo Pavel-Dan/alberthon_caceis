@@ -1,4 +1,26 @@
-.codex
-alberthon_caceis/
+# Raw data files — never commit client data
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.png
+
+# DuckDB binary
+*.duckdb
+*.duckdb.wal
+
+# Test output logs
+test_*_out.txt
+
+# Pipeline output artefacts
+outputs_hcv_notebook/
+
+# Python cache
 __pycache__/
-.mypy_cache/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
